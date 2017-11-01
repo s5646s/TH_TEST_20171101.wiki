@@ -4,4 +4,4 @@ Android
 
 IOS
 
-[Download]( https://ndeploy.navercorp.com/app/84/ios/ios-super-admin/LineTV_SE_v2.2.0.3_20171101-18-44/download)
+[Download](https://ndeploy.navercorp.com/app/84/ios/ios-super-admin/LineTV_SE_v2.2.0.3_20171101-18-44/download)
